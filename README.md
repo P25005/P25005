@@ -6,7 +6,7 @@ Mi perfil combina la creación de soluciones robustas de backend y escritorio (J
 Busco aplicar mi visión 360º del desarrollo de software para construir productos eficientes, escalables y centrados en el usuario.
 
 * 📚 **Técnico Superior en DAM** (Finalizado)
-* 💻 **Estudiante de DAW** (En curso)
+* 💻 **Estudiante de DAW** (Finalizado)
 * 🚀 Apasionado por el desarrollo híbrido y las arquitecturas limpias.
 * 📫 Puedes contactarme en [LinkedIn](https://www.linkedin.com/in/pau-mateo-dev) o visitar mi [portafolio](https://p25005.github.io).
 
